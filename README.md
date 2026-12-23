@@ -7,7 +7,7 @@
 
 Durante o estágio de nível superior em Ciência da Computação no INSS, atuei nas atribuições de **desenvolvimento de novas soluções** e **manutenção de sistemas e computadores** em uma Agência da Previdência Social (APS).
 
-Como entrega, desenvolvi uma **aplicação web de uso local em HTML puro + JavaScript** para apoiar uma rotina interna da agência. A ferramenta é executada no navegador, **sem backend, sem dependências externas e sem persistência de dados** — todo o processamento acontece em memória, durante o uso.
+Como entrega, desenvolvi uma **aplicação web de uso local em HTML puro + JavaScript** para apoiar uma rotina interna da agência. A ferramenta é executada no navegador, **sem backend, sem dependências externas e sem persistência de dados**: processa o dado informado, exibe o resultado na própria página e remove quaisquer resquícios de dados que possam ter ficado na interface.
 
 ## Por que o código-fonte e as telas não estão neste repositório
 
@@ -23,7 +23,7 @@ Explicar **como a ferramenta é construída** (as linguagens e tecnologias que a
 ## O que foi desenvolvido (em alto nível)
 
 - Aplicação web **client-side** em **HTML puro + JavaScript**, executada diretamente no navegador.
-- **Sem backend e sem persistência de dados**: nenhum dado é armazenado; o processamento ocorre em memória durante a sessão de uso.
+- **Sem backend e sem persistência de dados**: o dado é processado no navegador e o resultado é exibido na página; ao final, quaisquer resquícios de dados presentes na interface são removidos — nada é armazenado entre usos.
 - Apoio a uma rotina interna da unidade (detalhes funcionais não divulgados, para preservar a regra de negócio e a segurança do sistema).
 - Interface simples e objetiva, pensada para o uso local no dia a dia da agência.
 
@@ -32,8 +32,9 @@ Explicar **como a ferramenta é construída** (as linguagens e tecnologias que a
 ```mermaid
 flowchart LR
     U["Usuário (navegador)"] --> P["Página HTML local"]
-    P --> J["Script JavaScript<br/>(processamento em memória)"]
-    J --> R["Resultado exibido na tela"]
+    P --> J["Script JavaScript<br/>(processa o dado)"]
+    J --> R["Resultado exibido na página"]
+    R --> L["Remoção de resquícios de dados"]
 ```
 
 Sem servidor de aplicação, sem banco de dados e sem persistência entre sessões.
@@ -45,7 +46,7 @@ Sem servidor de aplicação, sem banco de dados e sem persistência entre sessõ
 | Marcação e linguagem | HTML puro + JavaScript (vanilla) |
 | Execução | 100% client-side, no navegador |
 | Backend | Não possui |
-| Persistência | Nenhuma — processamento apenas em memória |
+| Persistência | Nenhuma — o dado é processado e exibido na página; resquícios são removidos após o uso |
 | Dependências externas | Nenhuma |
 
 ## Meu papel

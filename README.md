@@ -23,7 +23,7 @@ Explicar **como a ferramenta é construída** (as linguagens e tecnologias que a
 ## O que foi desenvolvido (em alto nível)
 
 - Aplicação web **client-side** em **HTML puro + JavaScript**, executada diretamente no navegador.
-- **Sem backend e sem persistência de dados**: o dado é processado no navegador e o resultado é exibido na página; ao final, quaisquer resquícios de dados presentes na interface são removidos — nada é armazenado entre usos.
+- **Sem backend e sem persistência de dados**: o processamento e a exibição do resultado acontecem no próprio navegador; nada é armazenado entre usos.
 - Apoio a uma rotina interna da unidade (detalhes funcionais não divulgados, para preservar a regra de negócio e a segurança do sistema).
 - Interface simples e objetiva, pensada para o uso local no dia a dia da agência.
 
@@ -51,7 +51,7 @@ Sem servidor de aplicação, sem banco de dados e sem persistência entre sessõ
 
 ## Meu papel
 
-- Desenvolvimento da ferramenta: estrutura HTML, lógica em JavaScript e interface.
+- Concepção e desenvolvimento da ferramenta: estrutura HTML, lógica em JavaScript e interface.
 - Atuação nas atribuições previstas no contrato de estágio (desenvolvimento de novas soluções e manutenção de sistemas e computadores na APS).
 - Entrega da solução para uso local na unidade.
 
